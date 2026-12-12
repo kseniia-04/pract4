@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <body>
+    <div class="discount" id="discount-banner">
+      <div class="discount-text">
+        Discount 20% For New Member, &nbsp;<b>ONLY FOR TODAY!!</b>
+      </div>
+      <button
+        type="button"
+        class="discount-icon"
+        id="close-discount-btn"
+        aria-label="Закрыть"
+      >
+        <img src="/assets/icons/x-mark.svg" alt="" />
+      </button>
+    </div>
+    <div class="header-menu">
+      <div class="header-title">modeva</div>
+      <div class="menu">
+        <button
+          type="button"
+          class="burger-menu"
+          id="burger-menu"
+          aria-label="Открыть главное меню"
+        >
+          <img src="/assets/icons/burger.svg" alt="" />
+        </button>
+        <div class="menu-items" id="main-menu-items">
+          <div class="menu-row">
+            <a href="?menu=catalog">Catalog</a>
+            <div class="dropdown" id="dropdown">
+              <button
+                type="button"
+                class="dropdown-icon"
+                id="dropdown-icon"
+                aria-label="Открыть меню"
+                aria-expanded="false"
+                aria-controls="dropdown-menu"
+              >
+                <img src="/assets/icons/chevron-down.svg" alt="" />
+              </button>
+              <ul id="dropdown-menu" class="dropdown-menu" role="menu">
+                <li>
+                  <a href="?menu=catalog&subsection=woman">Woman</a>
+                </li>
+                <li>
+                  <a href="?menu=catalog&subsection=man">Man</a>
+                </li>
+                <li>
+                  <a href="?menu=catalog&subsection=children">Children</a>
+                </li>
+                <li>
+                  <a href="?menu=catalog&subsection=accessories">Accessories</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div><a href="?menu=sale">Sale</a></div>
+          <div><a href="?menu=arrival">New Arrival</a></div>
+          <div><a href="?menu=about">About</a></div>
+        </div>
+      </div>
+      <div class="menu-search">
+        <div class="header-icons">
+          <div class="search-box">
+            <div class="search-icon">
+              <img src="/assets/icons/magnifying-glass.svg" alt="" />
+            </div>
+            <input type="text" placeholder="Search" />
+          </div>
+          <div class="dropdown" id="profile-dropdown">
+            <button
+              type="button"
+              class="dropdown-icon"
+              id="profile-dropdown-icon"
+              aria-label="Открыть профиль"
+              aria-expanded="false"
+              aria-controls="profile-dropdown-menu"
+            >
+              <img src="/assets/icons/user.svg" alt="" class="menu-icon" />
+            </button>
+
+            <div
+              id="profile-dropdown-menu"
+              class="dropdown-menu profile-menu"
+              role="menu"
+            >
+              <div class="profile-title">Вход / Регистрация</div>
+              <div class="profile-form">
+                <div class="form-group">
+                  <div class="form-label">Почта</div>
+                  <input
+                    type="email"
+                    class="form-input"
+                    placeholder="Введите почту"
+                  />
+                </div>
+                <div class="form-group">
+                  <div class="form-label">Пароль</div>
+                  <input
+                    type="password"
+                    class="form-input"
+                    placeholder="Введите пароль"
+                  />
+                </div>
+                <button type="button" class="profile-submit-btn">Войти</button>
+              </div>
+              <div class="profile-links">
+                <div class="profile-link">Забыли пароль?</div>
+                <div class="profile-link">Создать аккаунт</div>
+              </div>
+            </div>
+          </div>
+          <img src="/assets/icons/shopping-cart.svg" alt="" class="menu-icon" />
+        </div>
+      </div>
+    </div>
+    <div class="header-title-row">
+      <div class="header-title-column">
+        <div class="title1">made in Indonesia, dedicated to Indonesia</div>
+        <div class="title2">
+          Discover the Art of <br />
+          Dressing Up
+        </div>
+      </div>
+    </div>
+    <div class="scroll">
+      <div>scroll down</div>
+      <div><img src="/assets/icons/chevron-double-down.svg" alt="" /></div>
+    </div>
+  </body>
+</html>
